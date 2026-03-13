@@ -1,0 +1,15 @@
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\bin\Debug\net10.0\Algoritmalar.exe
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\bin\Debug\net10.0\Algoritmalar.deps.json
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\bin\Debug\net10.0\Algoritmalar.runtimeconfig.json
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\bin\Debug\net10.0\Algoritmalar.dll
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\bin\Debug\net10.0\Algoritmalar.pdb
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.AssemblyInfoInputs.cache
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.AssemblyInfo.cs
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.csproj.CoreCompileInputs.cache
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.sourcelink.json
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.dll
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\refint\Algoritmalar.dll
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.pdb
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\Algoritmalar.genruntimeconfig.cache
+C:\Users\kutay\OneDrive\Masaüstü\Algoritmalar_Daily\Algoritmalar\obj\Debug\net10.0\ref\Algoritmalar.dll
